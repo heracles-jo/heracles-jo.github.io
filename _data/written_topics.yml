@@ -991,3 +991,14 @@
     - "lakehouse ingestion"
   slug: "olake-iceberg-cdc-replication"
   summary: "OLake Go의 Postgres CDC, durable state, Java Iceberg writer와 catalog commit을 연결해 정합성·복구·스키마 진화·보안·업그레이드 검증 기준을 정리."
+- date: 2026-11-27
+  title: "AI 실시간 리서치: last30days-skill 출처 신선도 검증"
+  github_repo: "https://github.com/mvanhorn/last30days-skill"
+  main_keyword: "AI 실시간 리서치"
+  related_keywords:
+    - "last30days-skill"
+    - "멀티소스 검색"
+    - "출처 신선도 검증"
+    - "리서치 에이전트 보안"
+  slug: "last30days-research-source-verification"
+  summary: "last30days-skill의 멀티소스 수집·점수화·합성 구조를 바탕으로 최신성, 출처 독립성, 프롬프트 인젝션, 자격증명과 PoC 검증 기준을 정리."
