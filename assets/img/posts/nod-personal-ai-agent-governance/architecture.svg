@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Nod 개인 AI 에이전트 아키텍처와 데이터 경계</title>
+  <desc id="desc">사용자 요청과 예약 작업이 서버 정책, Vault, 원장을 거쳐 모델, 앱, 브라우저와 샌드박스로 분기되는 구조</desc>
+  <rect width="1200" height="760" fill="#f8fafc"/>
+  <text x="60" y="68" fill="#0f172a" font-size="34" font-family="Arial, sans-serif" font-weight="800">개인 AI 에이전트의 권한·데이터 경계</text>
+  <text x="60" y="106" fill="#475569" font-size="19" font-family="Arial, sans-serif">‘로컬 실행’이라는 한 문장 대신 저장, 모델 처리, 앱 연결, 웹 실행을 분리한다.</text>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6z" fill="#64748b"/></marker></defs>
+  <g font-family="Arial, sans-serif">
+    <rect x="55" y="170" width="220" height="145" rx="18" fill="#fce7f3" stroke="#db2777" stroke-width="2"/>
+    <text x="165" y="215" text-anchor="middle" fill="#9d174d" font-size="24" font-weight="800">권한 근거</text><text x="165" y="253" text-anchor="middle" fill="#334155" font-size="18">사용자 메시지</text><text x="165" y="282" text-anchor="middle" fill="#334155" font-size="18">규칙 · schedule</text>
+    <rect x="375" y="145" width="360" height="205" rx="22" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+    <text x="555" y="195" text-anchor="middle" fill="#1e3a8a" font-size="26" font-weight="800">Nod 서버 신뢰 계층</text><text x="555" y="235" text-anchor="middle" fill="#334155" font-size="18">trust check · approval · run-once</text><text x="555" y="267" text-anchor="middle" fill="#334155" font-size="18">Vault · memory · schedule · task ledger</text><text x="555" y="299" text-anchor="middle" fill="#334155" font-size="18">PostgreSQL · pg-boss</text>
+    <path d="M275 242h90" stroke="#64748b" stroke-width="5" marker-end="url(#a)"/>
+
+    <rect x="850" y="135" width="280" height="105" rx="18" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+    <text x="990" y="178" text-anchor="middle" fill="#5b21b6" font-size="23" font-weight="800">모델 제공자</text><text x="990" y="211" text-anchor="middle" fill="#334155" font-size="17">대화 · 읽은 내용 · 판단</text>
+    <rect x="850" y="280" width="280" height="105" rx="18" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+    <text x="990" y="323" text-anchor="middle" fill="#166534" font-size="23" font-weight="800">연결 앱</text><text x="990" y="356" text-anchor="middle" fill="#334155" font-size="17">Gmail · Calendar · MCP</text>
+    <rect x="850" y="425" width="280" height="105" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+    <text x="990" y="468" text-anchor="middle" fill="#92400e" font-size="23" font-weight="800">브라우저 컨테이너</text><text x="990" y="501" text-anchor="middle" fill="#334155" font-size="17">공개 웹 · private entry</text>
+    <rect x="850" y="570" width="280" height="105" rx="18" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+    <text x="990" y="613" text-anchor="middle" fill="#1e293b" font-size="23" font-weight="800">workspace</text><text x="990" y="646" text-anchor="middle" fill="#334155" font-size="17">키 없는 sandbox</text>
+
+    <path d="M735 205h105" stroke="#7c3aed" stroke-width="4" marker-end="url(#a)"/>
+    <path d="M735 250h55v82h50" stroke="#16a34a" stroke-width="4" fill="none" marker-end="url(#a)"/>
+    <path d="M735 285h35v192h70" stroke="#d97706" stroke-width="4" fill="none" marker-end="url(#a)"/>
+    <path d="M735 320h20v302h85" stroke="#475569" stroke-width="4" fill="none" marker-end="url(#a)"/>
+
+    <rect x="55" y="440" width="680" height="225" rx="22" fill="#0f172a"/>
+    <text x="90" y="490" fill="#f8fafc" font-size="25" font-weight="800">검증해야 할 네 가지 약속</text>
+    <text x="90" y="535" fill="#fbcfe8" font-size="19">1. 저장: 대화·Vault·memory가 어디에 남는가</text>
+    <text x="90" y="572" fill="#ddd6fe" font-size="19">2. 모델: 어떤 내용이 어느 provider로 가는가</text>
+    <text x="90" y="609" fill="#bbf7d0" font-size="19">3. 앱: 관리형 연결 서비스와 보존 범위는 무엇인가</text>
+    <text x="90" y="646" fill="#fde68a" font-size="19">4. 웹: 검색·브라우저·비밀 입력의 최종 목적지는 어디인가</text>
+  </g>
+</svg>

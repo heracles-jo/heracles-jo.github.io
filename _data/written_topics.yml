@@ -1002,3 +1002,14 @@
     - "리서치 에이전트 보안"
   slug: "last30days-research-source-verification"
   summary: "last30days-skill의 멀티소스 수집·점수화·합성 구조를 바탕으로 최신성, 출처 독립성, 프롬프트 인젝션, 자격증명과 PoC 검증 기준을 정리."
+- date: 2026-11-29
+  title: "Nod 개인 AI 에이전트: 예약 작업·승인·프라이버시 검증"
+  github_repo: "https://github.com/n8n-io/nod"
+  main_keyword: "Nod 개인 AI 에이전트"
+  related_keywords:
+    - "개인 AI 에이전트 보안"
+    - "AI 에이전트 예약 작업"
+    - "일회성 승인"
+    - "로컬 AI 프라이버시"
+  slug: "nod-personal-ai-agent-governance"
+  summary: "Nod의 로컬·셀프호스트 구조, 예약 작업, trust check, 일회성 승인, Vault와 외부 데이터 흐름을 분석하고 개인 계정 연결 전 검증 기준을 정리."

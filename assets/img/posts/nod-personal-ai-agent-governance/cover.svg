@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Nod 개인 AI 에이전트 운영 검증</title>
+  <desc id="desc">개인 요청과 예약 작업이 승인, Vault, 샌드박스와 데이터 경계를 통과하는 구조</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111827"/><stop offset="1" stop-color="#312e81"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f472b6"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6z" fill="#93c5fd"/></marker>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g opacity=".13" stroke="#c4b5fd"><path d="M0 125h1200M0 250h1200M0 375h1200M0 500h1200"/><path d="M150 0v630M390 0v630M630 0v630M870 0v630M1110 0v630"/></g>
+  <text x="70" y="100" fill="#f9a8d4" font-size="24" font-family="Arial, sans-serif" font-weight="700">PERSONAL AGENT GOVERNANCE</text>
+  <text x="70" y="168" fill="#f8fafc" font-size="49" font-family="Arial, sans-serif" font-weight="800">Nod 개인 AI 에이전트</text>
+  <text x="70" y="222" fill="#dbeafe" font-size="33" font-family="Arial, sans-serif" font-weight="700">예약 작업·승인·프라이버시 검증</text>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="80" y="325" width="210" height="120" rx="20" fill="#1f2937" stroke="#f472b6" stroke-width="3"/>
+    <text x="185" y="372" fill="#fce7f3" font-size="23" font-weight="800">OWNER INTENT</text><text x="185" y="408" fill="#e5e7eb" font-size="18">대화 · 규칙 · schedule</text>
+    <rect x="390" y="300" width="300" height="170" rx="22" fill="#172554" stroke="url(#line)" stroke-width="3"/>
+    <text x="540" y="350" fill="#dbeafe" font-size="25" font-weight="800">SERVER TRUST LAYER</text><text x="540" y="390" fill="#e0e7ff" font-size="19">권한 판정 · Vault · 원장</text><text x="540" y="424" fill="#e0e7ff" font-size="19">run-once · 비용 한도</text>
+    <rect x="800" y="315" width="310" height="140" rx="22" fill="#0f2f3a" stroke="#34d399" stroke-width="3"/>
+    <text x="955" y="360" fill="#a7f3d0" font-size="24" font-weight="800">CONTROLLED ACTION</text><text x="955" y="398" fill="#d1fae5" font-size="18">앱 · 브라우저 · workspace</text><text x="955" y="428" fill="#d1fae5" font-size="18">결과 확인 · 감사 기록</text>
+  </g>
+  <path d="M290 385h90M690 385h100" stroke="#93c5fd" stroke-width="6" marker-end="url(#arrow)"/>
+  <rect x="70" y="535" width="1060" height="5" rx="3" fill="url(#line)"/>
+  <text x="70" y="585" fill="#cbd5e1" font-size="21" font-family="Arial, sans-serif">로컬 실행만 보지 말고 권한의 수명, 비밀 입력, 외부 전송과 복구를 함께 검증한다.</text>
+</svg>
