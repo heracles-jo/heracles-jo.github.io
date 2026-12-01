@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Obsidian AI 에이전트 스킬과 Vault 자동화</title>
+  <desc id="desc">Markdown, Bases, Canvas, CLI, Headless 계층을 검증 게이트로 연결한 표지</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171329"/><stop offset="1" stop-color="#43308f"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-opacity=".3"/></filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1030" cy="110" r="210" fill="#8b5cf6" opacity=".16"/>
+  <circle cx="112" cy="580" r="260" fill="#22d3ee" opacity=".09"/>
+  <g transform="translate(90 82)" fill="none" stroke="#c4b5fd" stroke-width="4" opacity=".85">
+    <path d="M80 0 155 40 178 126 115 205 24 180 0 86Z"/>
+    <path d="m80 0 35 205M0 86l178 40M24 180 155 40" opacity=".55"/>
+  </g>
+  <text x="320" y="160" fill="#ddd6fe" font-family="Arial, sans-serif" font-size="30" font-weight="700">OBSIDIAN AGENT SKILLS</text>
+  <text x="320" y="230" fill="#fff" font-family="Arial, sans-serif" font-size="54" font-weight="800">Vault 자동화의</text>
+  <text x="320" y="298" fill="#fff" font-family="Arial, sans-serif" font-size="54" font-weight="800">안전 기준</text>
+  <text x="320" y="350" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="24">열린 파일 형식 ≠ 검증된 변경</text>
+  <g transform="translate(120 435)" filter="url(#shadow)" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle">
+    <g><rect width="155" height="74" rx="16" fill="#312e81" stroke="#a78bfa"/><text x="77" y="44" fill="#fff">Markdown</text></g>
+    <g transform="translate(180)"><rect width="155" height="74" rx="16" fill="#312e81" stroke="#a78bfa"/><text x="77" y="44" fill="#fff">Bases</text></g>
+    <g transform="translate(360)"><rect width="155" height="74" rx="16" fill="#312e81" stroke="#a78bfa"/><text x="77" y="44" fill="#fff">Canvas</text></g>
+    <g transform="translate(540)"><rect width="155" height="74" rx="16" fill="#164e63" stroke="#67e8f9"/><text x="77" y="44" fill="#fff">CLI</text></g>
+    <g transform="translate(720)"><rect width="155" height="74" rx="16" fill="#164e63" stroke="#67e8f9"/><text x="77" y="44" fill="#fff">Headless</text></g>
+    <g transform="translate(900)"><rect width="155" height="74" rx="16" fill="#14532d" stroke="#86efac"/><text x="77" y="44" fill="#fff">검증·복구</text></g>
+  </g>
+  <text x="90" y="585" fill="#94a3b8" font-family="Arial, sans-serif" font-size="18">heracles.jo · 2026</text>
+</svg>

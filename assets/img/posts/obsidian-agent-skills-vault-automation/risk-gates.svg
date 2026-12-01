@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Obsidian Vault 자동화 위험 게이트</title>
+  <desc id="desc">대상 고정부터 복구 검증까지 자동화 위험을 차단하는 단계별 흐름</desc>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0 0 10 3 0 6Z" fill="#475569"/></marker></defs>
+  <rect width="1200" height="700" fill="#0f172a"/>
+  <text x="60" y="65" fill="#fff" font-family="Arial, sans-serif" font-size="32" font-weight="800">Vault 자동화는 다섯 개의 중단 게이트를 통과한다</text>
+  <g font-family="Arial, sans-serif">
+    <g transform="translate(60 135)"><rect width="200" height="150" rx="18" fill="#312e81" stroke="#a78bfa" stroke-width="3"/><text x="100" y="42" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">1. 대상 고정</text><text x="22" y="82" fill="#ddd6fe" font-size="16">Vault·path·파일 목록</text><text x="22" y="112" fill="#ddd6fe" font-size="16">쓰기 허용 범위</text></g>
+    <g transform="translate(280 135)"><rect width="200" height="150" rx="18" fill="#164e63" stroke="#67e8f9" stroke-width="3"/><text x="100" y="42" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">2. 형식 검증</text><text x="22" y="82" fill="#cffafe" font-size="16">YAML·JSON parse</text><text x="22" y="112" fill="#cffafe" font-size="16">formula·ID 참조</text></g>
+    <g transform="translate(500 135)"><rect width="200" height="150" rx="18" fill="#1e3a8a" stroke="#93c5fd" stroke-width="3"/><text x="100" y="42" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">3. 그래프 검증</text><text x="22" y="82" fill="#dbeafe" font-size="16">wikilink·embed</text><text x="22" y="112" fill="#dbeafe" font-size="16">rename·move 영향</text></g>
+    <g transform="translate(720 135)"><rect width="200" height="150" rx="18" fill="#7c2d12" stroke="#fdba74" stroke-width="3"/><text x="100" y="42" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">4. 원격 검증</text><text x="22" y="82" fill="#ffedd5" font-size="16">Sync 방향·충돌</text><text x="22" y="112" fill="#ffedd5" font-size="16">Publish dry run</text></g>
+    <g transform="translate(940 135)"><rect width="200" height="150" rx="18" fill="#14532d" stroke="#86efac" stroke-width="3"/><text x="100" y="42" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">5. 복구 검증</text><text x="22" y="82" fill="#dcfce7" font-size="16">snapshot·trash</text><text x="22" y="112" fill="#dcfce7" font-size="16">hash·링크 재검사</text></g>
+    <g stroke="#94a3b8" stroke-width="4" marker-end="url(#a)"><path d="M260 210h15"/><path d="M480 210h15"/><path d="M700 210h15"/><path d="M920 210h15"/></g>
+    <g transform="translate(95 365)"><rect width="1010" height="235" rx="24" fill="#1e293b" stroke="#475569" stroke-width="2"/><text x="40" y="52" fill="#f8fafc" font-size="24" font-weight="700">즉시 중단 신호</text><text x="55" y="95" fill="#fca5a5" font-size="18">• 다른 Vault 또는 허용 목록 밖 파일이 diff에 등장한다.</text><text x="55" y="130" fill="#fca5a5" font-size="18">• 파서는 성공했지만 link·formula·edge 참조가 끊어진다.</text><text x="55" y="165" fill="#fca5a5" font-size="18">• Sync가 local change를 되돌리거나 conflict를 조용히 덮어쓴다.</text><text x="55" y="200" fill="#fca5a5" font-size="18">• Publish 목록에 승인하지 않은 노트·첨부·비밀정보가 포함된다.</text></g>
+    <text x="600" y="655" text-anchor="middle" fill="#cbd5e1" font-size="19">게이트 하나라도 실패하면 원격 변경을 실행하지 않고 snapshot으로 되돌린다.</text>
+  </g>
+</svg>

@@ -1013,3 +1013,14 @@
     - "로컬 AI 프라이버시"
   slug: "nod-personal-ai-agent-governance"
   summary: "Nod의 로컬·셀프호스트 구조, 예약 작업, trust check, 일회성 승인, Vault와 외부 데이터 흐름을 분석하고 개인 계정 연결 전 검증 기준을 정리."
+- date: 2026-12-01
+  title: "Obsidian AI 에이전트 스킬: Vault 자동화 안전 기준"
+  github_repo: "https://github.com/obsidianmd/obsidian-skills"
+  main_keyword: "Obsidian AI 에이전트 스킬"
+  related_keywords:
+    - "Obsidian Skills"
+    - "Vault 자동화"
+    - "Obsidian CLI"
+    - "Obsidian Headless"
+  slug: "obsidian-agent-skills-vault-automation"
+  summary: "Obsidian Skills의 Markdown·Bases·Canvas·CLI·Headless 계층을 분석하고 링크·스키마·동기화·공개 범위를 지키는 자동화 검증 기준을 정리."
