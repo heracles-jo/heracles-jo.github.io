@@ -1024,3 +1024,14 @@
     - "Obsidian Headless"
   slug: "obsidian-agent-skills-vault-automation"
   summary: "Obsidian Skills의 Markdown·Bases·Canvas·CLI·Headless 계층을 분석하고 링크·스키마·동기화·공개 범위를 지키는 자동화 검증 기준을 정리."
+- date: 2026-12-03
+  title: "MiniMind 소형 LLM 학습: 2시간 재현의 검증 기준"
+  github_repo: "https://github.com/jingyaogong/minimind"
+  main_keyword: "MiniMind 소형 LLM 학습"
+  related_keywords:
+    - "LLM from scratch"
+    - "소형 언어 모델"
+    - "PyTorch LLM 학습"
+    - "학습 재현성"
+  slug: "minimind-small-llm-training-reproducibility"
+  summary: "MiniMind의 pretraining·SFT 파이프라인을 바탕으로 2시간 측정 범위, 데이터 계보, checkpoint 복구와 교육용 PoC 검증 기준을 정리."
