@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">GNM Prediction 아키텍처</title>
+  <desc id="desc">RGB 이미지 또는 영상이 GLR, GMR, JAX Fitter와 OpenXR Mapper를 통과하는 구조</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#071426"/><stop offset="1" stop-color="#102f4d"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6Z" fill="#67e8f9"/></marker>
+  </defs>
+  <rect width="1200" height="760" rx="26" fill="url(#bg)"/>
+  <text x="70" y="72" fill="#fff" font-size="34" font-family="Arial, sans-serif" font-weight="700">GNM Prediction: 관측을 검증 가능한 파라미터로 바꾸는 흐름</text>
+  <text x="70" y="110" fill="#a9c7df" font-size="20" font-family="Arial, sans-serif">각 단계의 중간 산출물과 불확실성을 저장해야 실패 원인을 분리할 수 있다.</text>
+  <g font-family="Arial, sans-serif">
+    <g transform="translate(70 180)"><rect width="190" height="190" rx="22" fill="#112e4d" stroke="#60a5fa" stroke-width="2"/><text x="95" y="44" text-anchor="middle" fill="#93c5fd" font-size="18">INPUT</text><circle cx="95" cy="98" r="39" fill="none" stroke="#67e8f9" stroke-width="4"/><circle cx="82" cy="91" r="4" fill="#67e8f9"/><circle cx="108" cy="91" r="4" fill="#67e8f9"/><path d="M80 116 Q95 127 111 116" fill="none" stroke="#67e8f9" stroke-width="3"/><text x="95" y="164" text-anchor="middle" fill="#fff" font-size="20">RGB / Video</text></g>
+    <path d="M275 275 H330" stroke="#67e8f9" stroke-width="4" marker-end="url(#arrow)"/>
+    <g transform="translate(345 180)"><rect width="205" height="190" rx="22" fill="#112e4d" stroke="#38bdf8" stroke-width="2"/><text x="102" y="44" text-anchor="middle" fill="#7dd3fc" font-size="18">GLR</text><g fill="#67e8f9"><circle cx="67" cy="91" r="5"/><circle cx="102" cy="75" r="5"/><circle cx="138" cy="91" r="5"/><circle cx="83" cy="119" r="5"/><circle cx="121" cy="119" r="5"/></g><path d="M56 134 Q102 156 149 134" fill="none" stroke="#67e8f9" stroke-width="2"/><text x="102" y="164" text-anchor="middle" fill="#fff" font-size="19">729 landmarks</text></g>
+    <path d="M565 275 H620" stroke="#67e8f9" stroke-width="4" marker-end="url(#arrow)"/>
+    <g transform="translate(635 180)"><rect width="205" height="190" rx="22" fill="#112e4d" stroke="#818cf8" stroke-width="2"/><text x="102" y="44" text-anchor="middle" fill="#a5b4fc" font-size="18">GMR</text><path d="M61 133 Q102 52 144 133 M75 103 H130 M102 72 V139" fill="none" stroke="#a5b4fc" stroke-width="4"/><text x="102" y="164" text-anchor="middle" fill="#fff" font-size="19">초기 3D 계수</text></g>
+    <path d="M855 275 H910" stroke="#67e8f9" stroke-width="4" marker-end="url(#arrow)"/>
+    <g transform="translate(925 180)"><rect width="205" height="190" rx="22" fill="#112e4d" stroke="#34d399" stroke-width="2"/><text x="102" y="44" text-anchor="middle" fill="#6ee7b7" font-size="18">JAX FITTER</text><path d="M52 120 C72 70 92 144 112 92 C130 50 151 120 157 78" fill="none" stroke="#6ee7b7" stroke-width="4"/><text x="102" y="151" text-anchor="middle" fill="#fff" font-size="17">prior · collision</text><text x="102" y="174" text-anchor="middle" fill="#fff" font-size="17">temporal smoothness</text></g>
+  </g>
+  <g transform="translate(150 465)" font-family="Arial, sans-serif"><rect width="900" height="190" rx="24" fill="#0a2038" stroke="#315a7b"/>
+    <text x="450" y="42" text-anchor="middle" fill="#fff" font-size="23" font-weight="700">검증 가능한 출력 계약</text>
+    <g transform="translate(45 75)"><rect width="180" height="74" rx="14" fill="#143857"/><text x="90" y="31" text-anchor="middle" fill="#7dd3fc" font-size="17">GNM Head</text><text x="90" y="55" text-anchor="middle" fill="#dbeafe" font-size="16">mesh + parameters</text></g>
+    <g transform="translate(265 75)"><rect width="180" height="74" rx="14" fill="#143857"/><text x="90" y="31" text-anchor="middle" fill="#7dd3fc" font-size="17">품질 지표</text><text x="90" y="55" text-anchor="middle" fill="#dbeafe" font-size="16">오차 + uncertainty</text></g>
+    <g transform="translate(485 75)"><rect width="180" height="74" rx="14" fill="#143857"/><text x="90" y="31" text-anchor="middle" fill="#7dd3fc" font-size="17">OpenXR</text><text x="90" y="55" text-anchor="middle" fill="#dbeafe" font-size="16">68 blendshapes</text></g>
+    <g transform="translate(705 75)"><rect width="150" height="74" rx="14" fill="#143857"/><text x="75" y="31" text-anchor="middle" fill="#7dd3fc" font-size="17">Manifest</text><text x="75" y="55" text-anchor="middle" fill="#dbeafe" font-size="16">hash + version</text></g>
+  </g>
+</svg>

@@ -1244,3 +1244,14 @@
     - "셀프호스트 control plane 복구"
   slug: "netbird-zero-trust-agent-network-access"
   summary: "NetBird에서 OIDC 사용자, 서버와 AI 에이전트를 분리하고 group policy, routing peer, DNS, audit log와 셀프호스트 control plane 복구를 설계하는 기준을 정리."
+- date: 2026-12-20
+  title: "Google GNM 3D 인체 모델: 얼굴 복원·OpenXR 검증 기준"
+  github_repo: "https://github.com/google/GNM"
+  main_keyword: "Google GNM 3D 인체 모델"
+  related_keywords:
+    - "파라메트릭 3D 얼굴 모델"
+    - "단안 3D 얼굴 복원"
+    - "OpenXR blendshape"
+    - "디지털 휴먼 검증"
+  slug: "google-gnm-parametric-human-head-model"
+  summary: "GNM Head와 Prediction의 랜드마크·파라메트릭 fitting·OpenXR 변환을 분석하고 identity 안정성, 표현 편향, 개인정보와 PoC 승격 기준을 정리."

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Google GNM 3D 인체 모델 검증</title>
+  <desc id="desc">단안 이미지에서 랜드마크, 파라메트릭 3D 머리, OpenXR 아바타로 이어지는 흐름</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07142b"/><stop offset="1" stop-color="#173a67"/></linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#63e6ff"/><stop offset="1" stop-color="#7c8cff"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-opacity=".28"/></filter>
+  </defs>
+  <rect width="1200" height="630" rx="28" fill="url(#bg)"/>
+  <circle cx="1030" cy="90" r="180" fill="#2ad1a3" opacity=".08"/>
+  <circle cx="170" cy="560" r="240" fill="#8b5cf6" opacity=".10"/>
+  <g filter="url(#shadow)">
+    <rect x="70" y="72" width="1060" height="486" rx="28" fill="#0b1e3a" stroke="#315a86"/>
+  </g>
+  <text x="112" y="145" fill="#8fe8ff" font-size="26" font-family="Arial, sans-serif" font-weight="700">PARAMETRIC HUMAN MODEL</text>
+  <text x="112" y="207" fill="#ffffff" font-size="50" font-family="Arial, sans-serif" font-weight="800">Google GNM</text>
+  <text x="112" y="262" fill="#dbeafe" font-size="31" font-family="Arial, sans-serif">얼굴 복원 · 표현 편향 · OpenXR 검증</text>
+  <g transform="translate(100 318)">
+    <rect width="250" height="132" rx="20" fill="#102c50" stroke="#3b82f6"/>
+    <circle cx="58" cy="66" r="34" fill="none" stroke="#67e8f9" stroke-width="4"/>
+    <circle cx="47" cy="58" r="3.5" fill="#67e8f9"/><circle cx="69" cy="58" r="3.5" fill="#67e8f9"/>
+    <path d="M45 78 Q58 88 72 78" fill="none" stroke="#67e8f9" stroke-width="3"/>
+    <text x="108" y="58" fill="#fff" font-size="22" font-family="Arial">RGB / Video</text>
+    <text x="108" y="88" fill="#9cc4e7" font-size="18" font-family="Arial">입력과 ROI</text>
+  </g>
+  <path d="M370 384 H455" stroke="#53d6ff" stroke-width="5" marker-end="url(#a)"/>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6Z" fill="#53d6ff"/></marker></defs>
+  <g transform="translate(470 305)">
+    <ellipse cx="150" cy="105" rx="86" ry="112" fill="none" stroke="url(#face)" stroke-width="5"/>
+    <path d="M92 90 Q150 48 208 90 M105 126 Q150 158 195 126 M150 75 V145" fill="none" stroke="#7dd3fc" stroke-width="3" opacity=".9"/>
+    <g fill="#a5f3fc"><circle cx="115" cy="98" r="5"/><circle cx="185" cy="98" r="5"/><circle cx="150" cy="128" r="5"/><circle cx="122" cy="146" r="4"/><circle cx="178" cy="146" r="4"/></g>
+    <text x="55" y="258" fill="#fff" font-size="23" font-family="Arial">GNM Head + Fitter</text>
+    <text x="52" y="287" fill="#9cc4e7" font-size="17" font-family="Arial">identity · expression · pose</text>
+  </g>
+  <path d="M780 384 H852" stroke="#53d6ff" stroke-width="5" marker-end="url(#a)"/>
+  <g transform="translate(870 318)">
+    <rect width="220" height="132" rx="20" fill="#102c50" stroke="#34d399"/>
+    <path d="M43 88 Q72 30 101 88 M51 80 H93" fill="none" stroke="#6ee7b7" stroke-width="5"/>
+    <text x="116" y="58" text-anchor="middle" fill="#fff" font-size="22" font-family="Arial">OpenXR</text>
+    <text x="116" y="88" text-anchor="middle" fill="#9cc4e7" font-size="18" font-family="Arial">68 blendshapes</text>
+  </g>
+  <text x="108" y="518" fill="#92b9db" font-size="18" font-family="Arial">정확도보다 먼저 identity 안정성, 집단별 실패율, 데이터 수명주기를 측정한다</text>
+</svg>
