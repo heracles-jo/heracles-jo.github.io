@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Argus Windows 작업 관리자 검증</title>
+  <desc id="desc">Windows 프로세스와 하드웨어 데이터를 실시간 화면, 30일 이력, MCP 진단으로 연결하는 구조</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071525"/><stop offset="1" stop-color="#153f5b"/></linearGradient>
+    <linearGradient id="chart" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#34d399"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-opacity=".3"/></filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6Z" fill="#67e8f9"/></marker>
+  </defs>
+  <rect width="1200" height="630" rx="28" fill="url(#bg)"/>
+  <circle cx="1040" cy="110" r="210" fill="#22d3ee" opacity=".08"/>
+  <circle cx="120" cy="570" r="230" fill="#34d399" opacity=".08"/>
+  <g filter="url(#shadow)"><rect x="70" y="66" width="1060" height="498" rx="28" fill="#0a2035" stroke="#315b74"/></g>
+  <text x="110" y="137" fill="#7dd3fc" font-size="25" font-family="Arial, sans-serif" font-weight="700">WINDOWS PROCESS OBSERVABILITY</text>
+  <text x="110" y="204" fill="#fff" font-size="50" font-family="Arial, sans-serif" font-weight="800">Argus 작업 관리자</text>
+  <text x="110" y="258" fill="#dbeafe" font-size="30" font-family="Arial, sans-serif">30일 이력 · 특권 경계 · MCP 진단 검증</text>
+  <g transform="translate(105 318)">
+    <rect width="250" height="145" rx="20" fill="#102e47" stroke="#38bdf8"/>
+    <rect x="30" y="30" width="190" height="76" rx="10" fill="#071b2d"/>
+    <path d="M43 86 L72 64 L102 78 L130 42 L158 68 L205 49" fill="none" stroke="url(#chart)" stroke-width="5"/>
+    <text x="125" y="130" text-anchor="middle" fill="#fff" font-size="20" font-family="Arial">Live Snapshot</text>
+  </g>
+  <path d="M375 390 H450" stroke="#67e8f9" stroke-width="5" marker-end="url(#arrow)"/>
+  <g transform="translate(470 318)">
+    <rect width="250" height="145" rx="20" fill="#102e47" stroke="#34d399"/>
+    <path d="M45 44 H205 M45 72 H180 M45 100 H218" stroke="#6ee7b7" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="65" cy="44" r="12" fill="#0a2035" stroke="#a7f3d0" stroke-width="3"/>
+    <circle cx="160" cy="72" r="12" fill="#0a2035" stroke="#a7f3d0" stroke-width="3"/>
+    <text x="125" y="130" text-anchor="middle" fill="#fff" font-size="20" font-family="Arial">30-day History</text>
+  </g>
+  <path d="M740 390 H815" stroke="#67e8f9" stroke-width="5" marker-end="url(#arrow)"/>
+  <g transform="translate(835 318)">
+    <rect width="250" height="145" rx="20" fill="#102e47" stroke="#a78bfa"/>
+    <path d="M68 80 C68 47 96 34 125 49 C151 27 188 47 184 80 C184 105 159 113 126 113 C94 113 68 105 68 80Z" fill="none" stroke="#c4b5fd" stroke-width="4"/>
+    <text x="126" y="88" text-anchor="middle" fill="#fff" font-size="22" font-family="Arial">MCP</text>
+    <text x="125" y="130" text-anchor="middle" fill="#fff" font-size="20" font-family="Arial">Read-only Diagnosis</text>
+  </g>
+  <text x="108" y="525" fill="#9fc5dc" font-size="18" font-family="Arial, sans-serif">빠른 UI보다 이력의 누락 조건, 특권 기능의 복구, 외부 모델로 나가는 데이터를 먼저 검증한다</text>
+</svg>
