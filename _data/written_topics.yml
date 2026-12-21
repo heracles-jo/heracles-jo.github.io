@@ -1266,3 +1266,14 @@
     - "프로세스 관측성"
   slug: "argus-windows-task-manager-observability"
   summary: "Argus의 Windows 네이티브 수집, 30일 이력, 특권 서비스와 읽기 전용 MCP를 분석하고 성능·권한·복구·개인정보 승격 기준을 정리."
+- date: 2026-12-22
+  title: "garak LLM 취약점 스캔: 레드팀 결과를 회귀 게이트로 쓰는 기준"
+  github_repo: "https://github.com/NVIDIA/garak"
+  main_keyword: "garak LLM 취약점 스캔"
+  related_keywords:
+    - "LLM 보안 회귀 테스트"
+    - "생성형 AI 레드팀"
+    - "프롬프트 인젝션 테스트"
+    - "LLM 배포 게이트"
+  slug: "garak-llm-vulnerability-scanner-regression-gate"
+  summary: "garak의 probe·detector·taxonomy 구조를 분석하고 오탐, 비결정성, agent 도구 부작용과 민감 로그를 통제해 LLM 취약점 스캔을 회귀 게이트로 운영하는 기준을 정리."
