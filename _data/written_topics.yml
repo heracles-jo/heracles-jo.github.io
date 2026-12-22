@@ -1277,3 +1277,14 @@
     - "LLM 배포 게이트"
   slug: "garak-llm-vulnerability-scanner-regression-gate"
   summary: "garak의 probe·detector·taxonomy 구조를 분석하고 오탐, 비결정성, agent 도구 부작용과 민감 로그를 통제해 LLM 취약점 스캔을 회귀 게이트로 운영하는 기준을 정리."
+- date: 2026-12-23
+  title: "3FS AI 분산 파일 시스템: 체크포인트·KV 캐시 운영 기준"
+  github_repo: "https://github.com/deepseek-ai/3FS"
+  main_keyword: "3FS AI 분산 파일 시스템"
+  related_keywords:
+    - "AI 체크포인트 스토리지"
+    - "KV 캐시 스토리지"
+    - "RDMA 분산 파일 시스템"
+    - "AI 인프라 스토리지"
+  slug: "3fs-ai-distributed-filesystem"
+  summary: "3FS의 FUSE·USRBIO·FoundationDB·CRAQ·EC 구조를 분석하고 체크포인트와 KV 캐시의 성능, 무결성 복구, 보안, PoC 도입 기준을 정리."

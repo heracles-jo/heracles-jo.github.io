@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">3FS 도입 전 PoC 의사결정 게이트</title>
+  <desc id="desc">워크로드 적합성, 성능 재현, 장애 복구, 보안 운영을 차례로 검증해 3FS 도입 여부를 결정하는 흐름</desc>
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0 0L0 6L9 3Z" fill="#526b82"/></marker>
+    <filter id="shadow"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-opacity="0.14"/></filter>
+  </defs>
+  <rect width="1200" height="760" fill="#f7f9fc"/>
+  <text x="60" y="64" fill="#17283a" font-family="Arial, sans-serif" font-size="34" font-weight="800">TiB/s 벤치마크보다 먼저 통과해야 할 네 가지 게이트</text>
+  <text x="60" y="101" fill="#5b6f82" font-family="Arial, sans-serif" font-size="19">프로젝트 제공 수치는 출발점이다. 조직의 하드웨어·데이터·장애 조건에서 재현되지 않으면 도입 근거가 아니다.</text>
+  <g filter="url(#shadow)" font-family="Arial, sans-serif">
+    <rect x="64" y="164" width="238" height="254" rx="22" fill="#ffffff" stroke="#3478b8" stroke-width="2"/>
+    <circle cx="183" cy="217" r="28" fill="#dbeafe"/>
+    <text x="183" y="226" text-anchor="middle" fill="#1d4ed8" font-size="24" font-weight="800">1</text>
+    <text x="183" y="273" text-anchor="middle" fill="#173d68" font-size="23" font-weight="800">워크로드 적합성</text>
+    <text x="88" y="315" fill="#4b6176" font-size="17">대형 파일·batch I/O인가?</text>
+    <text x="88" y="347" fill="#4b6176" font-size="17">checkpoint·KV cache 비중은?</text>
+    <text x="88" y="379" fill="#4b6176" font-size="17">POSIX 완전 호환이 필요한가?</text>
+
+    <rect x="342" y="164" width="238" height="254" rx="22" fill="#ffffff" stroke="#8b5cf6" stroke-width="2"/>
+    <circle cx="461" cy="217" r="28" fill="#ede9fe"/>
+    <text x="461" y="226" text-anchor="middle" fill="#6d28d9" font-size="24" font-weight="800">2</text>
+    <text x="461" y="273" text-anchor="middle" fill="#503078" font-size="23" font-weight="800">성능 재현</text>
+    <text x="366" y="315" fill="#625570" font-size="17">P95/P99 latency를 재는가?</text>
+    <text x="366" y="347" fill="#625570" font-size="17">checkpoint burst와 겹치는가?</text>
+    <text x="366" y="379" fill="#625570" font-size="17">recovery 중 SLO가 유지되나?</text>
+
+    <rect x="620" y="164" width="238" height="254" rx="22" fill="#ffffff" stroke="#e08a1e" stroke-width="2"/>
+    <circle cx="739" cy="217" r="28" fill="#ffedd5"/>
+    <text x="739" y="226" text-anchor="middle" fill="#c2570b" font-size="24" font-weight="800">3</text>
+    <text x="739" y="273" text-anchor="middle" fill="#7c4b1a" font-size="23" font-weight="800">무결성·복구</text>
+    <text x="644" y="315" fill="#6c5b49" font-size="17">checksum corruption을 복구하나?</text>
+    <text x="644" y="347" fill="#6c5b49" font-size="17">SSD·노드·FDB 장애 훈련은?</text>
+    <text x="644" y="379" fill="#6c5b49" font-size="17">upgrade·rollback runbook이 있나?</text>
+
+    <rect x="898" y="164" width="238" height="254" rx="22" fill="#ffffff" stroke="#16a36a" stroke-width="2"/>
+    <circle cx="1017" cy="217" r="28" fill="#d1fae5"/>
+    <text x="1017" y="226" text-anchor="middle" fill="#08784b" font-size="24" font-weight="800">4</text>
+    <text x="1017" y="273" text-anchor="middle" fill="#175f47" font-size="23" font-weight="800">보안·운영</text>
+    <text x="922" y="315" fill="#49685d" font-size="17">RPC·WebUI를 격리했는가?</text>
+    <text x="922" y="347" fill="#49685d" font-size="17">ACL·token 회귀를 시험하나?</text>
+    <text x="922" y="379" fill="#49685d" font-size="17">SSD·RDMA·인력 TCO는?</text>
+  </g>
+  <path d="M302 291H330" stroke="#526b82" stroke-width="4" marker-end="url(#a)"/>
+  <path d="M580 291H608" stroke="#526b82" stroke-width="4" marker-end="url(#a)"/>
+  <path d="M858 291H886" stroke="#526b82" stroke-width="4" marker-end="url(#a)"/>
+  <g font-family="Arial, sans-serif" filter="url(#shadow)">
+    <path d="M385 500H815L894 580L815 660H385L306 580Z" fill="#102d49" stroke="#34d399" stroke-width="3"/>
+    <text x="600" y="552" text-anchor="middle" fill="#78e5ba" font-size="24" font-weight="800">모든 게이트 통과</text>
+    <text x="600" y="594" text-anchor="middle" fill="#ffffff" font-size="29" font-weight="800">제한된 워크로드부터 단계적 승격</text>
+    <text x="600" y="629" text-anchor="middle" fill="#bdcfdf" font-size="18">shadow read → checkpoint canary → 복구 훈련 → production 확대</text>
+  </g>
+  <rect x="64" y="514" width="206" height="132" rx="18" fill="#fff3f3" stroke="#ef4444"/>
+  <text x="167" y="554" text-anchor="middle" fill="#b4232c" font-family="Arial, sans-serif" font-size="20" font-weight="800">하나라도 실패</text>
+  <text x="167" y="588" text-anchor="middle" fill="#74484d" font-family="Arial, sans-serif" font-size="17">기존 파일 시스템 유지</text>
+  <text x="167" y="617" text-anchor="middle" fill="#74484d" font-family="Arial, sans-serif" font-size="17">병목만 별도 최적화</text>
+  <path d="M306 580H282" stroke="#ef4444" stroke-width="4" marker-end="url(#a)"/>
+  <path d="M600 418V488" stroke="#526b82" stroke-width="4" marker-end="url(#a)"/>
+</svg>

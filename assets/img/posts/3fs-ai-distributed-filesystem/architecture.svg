@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">3FS 클라이언트, 메타데이터, 데이터 경로 아키텍처</title>
+  <desc id="desc">AI 애플리케이션이 FUSE와 USRBIO를 거쳐 FoundationDB 메타데이터 서비스와 RDMA 스토리지 체인에 접근하는 구조</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0 0L0 6L9 3Z" fill="#3478b8"/></marker>
+    <filter id="s"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-opacity="0.15"/></filter>
+  </defs>
+  <rect width="1200" height="760" fill="#f5f8fc"/>
+  <text x="60" y="62" fill="#14263b" font-family="Arial, sans-serif" font-size="34" font-weight="800">3FS는 호환 경로와 고대역폭 데이터 경로를 분리한다</text>
+  <text x="60" y="99" fill="#53687d" font-family="Arial, sans-serif" font-size="19">메타데이터 일관성은 FoundationDB에, 대용량 I/O는 클라이언트가 계산한 chain과 RDMA에 맡긴다.</text>
+  <g filter="url(#s)" font-family="Arial, sans-serif">
+    <rect x="60" y="148" width="260" height="194" rx="20" fill="#ffffff" stroke="#8ca3b8"/>
+    <text x="190" y="190" text-anchor="middle" fill="#14263b" font-size="23" font-weight="800">AI 워크로드</text>
+    <text x="86" y="230" fill="#455b70" font-size="18">• 데이터 전처리</text>
+    <text x="86" y="262" fill="#455b70" font-size="18">• dataloader</text>
+    <text x="86" y="294" fill="#455b70" font-size="18">• checkpoint</text>
+    <text x="86" y="326" fill="#455b70" font-size="18">• KV cache</text>
+
+    <rect x="392" y="148" width="330" height="194" rx="20" fill="#e9f4ff" stroke="#3478b8"/>
+    <text x="557" y="190" text-anchor="middle" fill="#15558d" font-size="23" font-weight="800">3FS 사용자 공간 클라이언트</text>
+    <text x="420" y="230" fill="#365d7e" font-size="18">FUSE: POSIX·metadata·일반 I/O</text>
+    <text x="420" y="262" fill="#365d7e" font-size="18">USRBIO: shared memory·batch I/O</text>
+    <text x="420" y="294" fill="#365d7e" font-size="18">chain table 캐시·chunk 위치 계산</text>
+    <text x="420" y="326" fill="#365d7e" font-size="18">stale version 감지 후 routing refresh</text>
+
+    <rect x="800" y="148" width="338" height="194" rx="20" fill="#fff5df" stroke="#d89722"/>
+    <text x="969" y="190" text-anchor="middle" fill="#8a5a09" font-size="23" font-weight="800">관리·메타데이터 경로</text>
+    <text x="826" y="230" fill="#705d38" font-size="18">stateless metadata service</text>
+    <text x="826" y="262" fill="#705d38" font-size="18">FoundationDB transaction</text>
+    <text x="826" y="294" fill="#705d38" font-size="18">mgmtd heartbeat·chain version</text>
+    <text x="826" y="326" fill="#705d38" font-size="18">inode·ACL·placement metadata</text>
+  </g>
+  <path d="M320 245H380" stroke="#3478b8" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M722 225H788" stroke="#d89722" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <g filter="url(#s)" font-family="Arial, sans-serif">
+    <rect x="124" y="438" width="270" height="190" rx="20" fill="#ffffff" stroke="#35a16b"/>
+    <text x="259" y="480" text-anchor="middle" fill="#176a45" font-size="23" font-weight="800">CR / CRAQ chain</text>
+    <text x="150" y="520" fill="#416756" font-size="18">강한 일관성·read-any replica</text>
+    <text x="150" y="552" fill="#416756" font-size="18">copy-on-write overwrite</text>
+    <text x="150" y="584" fill="#416756" font-size="18">foreground와 recovery 병행</text>
+    <text x="150" y="616" fill="#416756" font-size="18">부분 쓰기·hot chunk</text>
+
+    <rect x="465" y="438" width="270" height="190" rx="20" fill="#ffffff" stroke="#8b5cf6"/>
+    <text x="600" y="480" text-anchor="middle" fill="#623ea4" font-size="23" font-weight="800">Erasure Coding</text>
+    <text x="491" y="520" fill="#5e5272" font-size="18">full chunk의 공간 효율</text>
+    <text x="491" y="552" fill="#5e5272" font-size="18">data + parity fragment</text>
+    <text x="491" y="584" fill="#5e5272" font-size="18">partial update는 CR로 복귀</text>
+    <text x="491" y="616" fill="#5e5272" font-size="18">degraded read·reconstruction</text>
+
+    <rect x="806" y="438" width="270" height="190" rx="20" fill="#ffffff" stroke="#ef6b4a"/>
+    <text x="941" y="480" text-anchor="middle" fill="#a33c24" font-size="23" font-weight="800">SSD + RDMA</text>
+    <text x="832" y="520" fill="#715249" font-size="18">Direct I/O·io_uring</text>
+    <text x="832" y="552" fill="#715249" font-size="18">RocksDB chunk metadata</text>
+    <text x="832" y="584" fill="#715249" font-size="18">BIBD 기반 균형 placement</text>
+    <text x="832" y="616" fill="#715249" font-size="18">failure-domain 검증 필요</text>
+  </g>
+  <path d="M557 342V390H259V426" fill="none" stroke="#3478b8" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M557 342V426" fill="none" stroke="#3478b8" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M557 390H941V426" fill="none" stroke="#3478b8" stroke-width="4" marker-end="url(#arrow)"/>
+  <rect x="124" y="670" width="952" height="52" rx="14" fill="#deebf6"/>
+  <text x="600" y="704" text-anchor="middle" fill="#294056" font-family="Arial, sans-serif" font-size="19" font-weight="700">고대역폭은 전체 계약의 한 부분이다: metadata·placement·checksum·복구 상태가 함께 맞아야 파일 시스템이 된다.</text>
+</svg>
