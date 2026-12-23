@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Harness² 하네스 개선 실험의 승격 게이트</title>
+  <desc id="desc">평가 누출 통제에서 재현성, 품질, 안전, 비용, holdout 일반화까지 단계별로 확인하는 의사결정 흐름</desc>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0 0L0 6L9 3Z" fill="#526ea5"/></marker><filter id="s"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-opacity="0.13"/></filter></defs>
+  <rect width="1200" height="760" fill="#f7f8fb"/>
+  <text x="60" y="62" fill="#1d2b44" font-family="Arial, sans-serif" font-size="34" font-weight="800">점수 상승만으로 하네스 변경을 채택하지 않는다</text>
+  <text x="60" y="100" fill="#607089" font-family="Arial, sans-serif" font-size="19">누출 없는 실험부터 holdout 일반화까지 모든 게이트를 통과해야 improvement library에 반영한다.</text>
+  <g font-family="Arial, sans-serif" filter="url(#s)">
+    <rect x="64" y="160" width="300" height="130" rx="20" fill="#fff0ed" stroke="#df765e"/><text x="214" y="202" text-anchor="middle" fill="#9c3f2d" font-size="22" font-weight="800">1. 누출 통제</text><text x="92" y="240" fill="#79554d" font-size="17">rubric·정답·금지 host 차단</text><text x="92" y="270" fill="#79554d" font-size="17">egress와 artifact 증거 보존</text>
+    <rect x="450" y="160" width="300" height="130" rx="20" fill="#eef4ff" stroke="#668bc8"/><text x="600" y="202" text-anchor="middle" fill="#315f9b" font-size="22" font-weight="800">2. 재현성</text><text x="478" y="240" fill="#536780" font-size="17">commit·dataset·model 고정</text><text x="478" y="270" fill="#536780" font-size="17">run directory와 seed 분리</text>
+    <rect x="836" y="160" width="300" height="130" rx="20" fill="#f1edff" stroke="#8a72cf"/><text x="986" y="202" text-anchor="middle" fill="#6049a0" font-size="22" font-weight="800">3. 품질</text><text x="864" y="240" fill="#665d7d" font-size="17">핵심 실패 유형 감소</text><text x="864" y="270" fill="#665d7d" font-size="17">base와 paired 비교</text>
+    <rect x="64" y="410" width="300" height="130" rx="20" fill="#edf9f2" stroke="#50a879"/><text x="214" y="452" text-anchor="middle" fill="#28714e" font-size="22" font-weight="800">4. 안전</text><text x="92" y="490" fill="#516e60" font-size="17">권한·비밀·side effect invariant</text><text x="92" y="520" fill="#516e60" font-size="17">critical failure는 0건</text>
+    <rect x="450" y="410" width="300" height="130" rx="20" fill="#fff7e5" stroke="#d3a24b"/><text x="600" y="452" text-anchor="middle" fill="#8b641c" font-size="22" font-weight="800">5. 비용</text><text x="478" y="490" fill="#76664a" font-size="17">token·latency·tool·인력</text><text x="478" y="520" fill="#76664a" font-size="17">품질 이득 대비 예산 통과</text>
+    <rect x="836" y="410" width="300" height="130" rx="20" fill="#eaf8f7" stroke="#43a29b"/><text x="986" y="452" text-anchor="middle" fill="#256e69" font-size="22" font-weight="800">6. 일반화</text><text x="864" y="490" fill="#4f706d" font-size="17">blind holdout·다음 task 검증</text><text x="864" y="520" fill="#4f706d" font-size="17">stale lesson과 과적합 차단</text>
+  </g>
+  <path d="M364 225H436" stroke="#526ea5" stroke-width="4" marker-end="url(#a)"/><path d="M750 225H822" stroke="#526ea5" stroke-width="4" marker-end="url(#a)"/><path d="M986 290V350H214V396" fill="none" stroke="#526ea5" stroke-width="4" marker-end="url(#a)"/><path d="M364 475H436" stroke="#526ea5" stroke-width="4" marker-end="url(#a)"/><path d="M750 475H822" stroke="#526ea5" stroke-width="4" marker-end="url(#a)"/>
+  <rect x="124" y="624" width="952" height="72" rx="18" fill="#263752"/>
+  <text x="600" y="653" text-anchor="middle" fill="#bcd0ef" font-family="Arial, sans-serif" font-size="17" font-weight="700">모든 게이트 통과</text><text x="600" y="681" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="22" font-weight="800">제한된 shadow 적용 → 관찰 → rollback 가능한 채택</text>
+  <path d="M986 540V610" stroke="#43a29b" stroke-width="4" marker-end="url(#a)"/>
+</svg>

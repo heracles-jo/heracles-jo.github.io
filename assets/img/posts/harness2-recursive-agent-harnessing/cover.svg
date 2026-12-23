@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Harness² 재귀 에이전트 하네스 검증 기준</title>
+  <desc id="desc">모델을 바꾸지 않고 프롬프트, 도구, 메모리와 가드레일을 실행 증거로 개선하는 Harness² 개념도</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11152b"/><stop offset="1" stop-color="#243b68"/></linearGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-opacity="0.3"/></filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0 0L0 6L9 3Z" fill="#8b9cff"/></marker>
+  </defs>
+  <rect width="1200" height="630" rx="28" fill="url(#bg)"/>
+  <circle cx="1070" cy="80" r="190" fill="#a78bfa" opacity="0.09"/><circle cx="80" cy="600" r="220" fill="#38bdf8" opacity="0.08"/>
+  <text x="72" y="86" fill="#aebbe4" font-family="Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="3">AGENT HARNESS ENGINEERING</text>
+  <text x="72" y="157" fill="#ffffff" font-family="Arial, sans-serif" font-size="52" font-weight="800">Harness² 재귀 에이전트 하네스</text>
+  <text x="72" y="215" fill="#d9e1ff" font-family="Arial, sans-serif" font-size="30" font-weight="600">모델 교체 없이 성능을 높이는 검증 기준</text>
+  <g filter="url(#shadow)" font-family="Arial, sans-serif">
+    <rect x="72" y="292" width="244" height="132" rx="20" fill="#1b2748" stroke="#5d76b5"/>
+    <text x="194" y="340" text-anchor="middle" fill="#60a5fa" font-size="22" font-weight="800">PROPOSE</text><text x="194" y="380" text-anchor="middle" fill="#f1f5ff" font-size="20">하네스 후보</text><text x="194" y="408" text-anchor="middle" fill="#abb8dd" font-size="16">prompt · tool · memory</text>
+    <rect x="478" y="292" width="244" height="132" rx="20" fill="#1b2748" stroke="#7c6fd0"/>
+    <text x="600" y="340" text-anchor="middle" fill="#a78bfa" font-size="22" font-weight="800">PROBE</text><text x="600" y="380" text-anchor="middle" fill="#f1f5ff" font-size="20">대조 실행</text><text x="600" y="408" text-anchor="middle" fill="#abb8dd" font-size="16">trajectory · outcome</text>
+    <rect x="884" y="292" width="244" height="132" rx="20" fill="#1b2748" stroke="#46b5aa"/>
+    <text x="1006" y="340" text-anchor="middle" fill="#34d399" font-size="22" font-weight="800">COMPOSE</text><text x="1006" y="380" text-anchor="middle" fill="#f1f5ff" font-size="20">증거 기반 합성</text><text x="1006" y="408" text-anchor="middle" fill="#abb8dd" font-size="16">adopt · reflect · rollback</text>
+  </g>
+  <path d="M326 358H462" stroke="url(#flow)" stroke-width="5" marker-end="url(#arrow)"/><path d="M732 358H868" stroke="url(#flow)" stroke-width="5" marker-end="url(#arrow)"/>
+  <rect x="72" y="496" width="1056" height="68" rx="18" fill="#111d38" stroke="#354977"/>
+  <text x="600" y="539" text-anchor="middle" fill="#e4eaff" font-family="Arial, sans-serif" font-size="22" font-weight="700">점수 상승보다 누출 통제 · 격리 · 비용 · holdout 일반화를 먼저 검증한다</text>
+</svg>

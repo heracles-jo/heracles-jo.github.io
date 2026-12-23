@@ -1288,3 +1288,14 @@
     - "AI 인프라 스토리지"
   slug: "3fs-ai-distributed-filesystem"
   summary: "3FS의 FUSE·USRBIO·FoundationDB·CRAQ·EC 구조를 분석하고 체크포인트와 KV 캐시의 성능, 무결성 복구, 보안, PoC 도입 기준을 정리."
+- date: 2026-12-24
+  title: "Harness² 재귀 에이전트 하네스: 모델 교체 없이 성능을 높이는 검증 기준"
+  github_repo: "https://github.com/google-research/harness2"
+  main_keyword: "Harness² 재귀 에이전트 하네스"
+  related_keywords:
+    - "agent harness"
+    - "recursive improvement"
+    - "Propose Probe Compose"
+    - "에이전트 평가 누출"
+  slug: "harness2-recursive-agent-harnessing"
+  summary: "Harness²의 작업 수준·하네싱 수준 재귀를 분석하고 평가 누출, 실행 격리, 비용, improvement library와 holdout 일반화 검증 기준을 정리."
