@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Monty 도입을 위한 선택·검증 게이트</title>
+  <desc id="desc">Python subset 적합성부터 capability, resource limit, snapshot 신뢰, 격리 강도까지 단계별로 판단하는 흐름</desc>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0 0L0 6L9 3Z" fill="#4c7482"/></marker><filter id="s"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-opacity="0.13"/></filter></defs>
+  <rect width="1200" height="760" fill="#f7f9fa"/>
+  <text x="60" y="62" fill="#1b3440" font-family="Arial, sans-serif" font-size="34" font-weight="800">언어 수준 샌드박스가 맞는 작업만 제한적으로 승격한다</text>
+  <text x="60" y="100" fill="#607680" font-family="Arial, sans-serif" font-size="19">전체 CPython·패키지 설치·강한 테넌트 격리가 필요하면 container 또는 MicroVM 경로로 보낸다.</text>
+  <g font-family="Arial, sans-serif" filter="url(#s)">
+    <rect x="64" y="152" width="300" height="132" rx="20" fill="#eef5ff" stroke="#668fc0"/><text x="214" y="194" text-anchor="middle" fill="#335f8e" font-size="22" font-weight="800">1. 언어 적합성</text><text x="92" y="234" fill="#556e87" font-size="17">subset·stdlib로 업무가 가능한가</text><text x="92" y="264" fill="#556e87" font-size="17">CPython golden corpus와 비교</text>
+    <rect x="450" y="152" width="300" height="132" rx="20" fill="#edf9f4" stroke="#55a47d"/><text x="600" y="194" text-anchor="middle" fill="#2c7353" font-size="22" font-weight="800">2. 권한 표면</text><text x="478" y="234" fill="#557366" font-size="17">업무 함수·mount를 최소화</text><text x="478" y="264" fill="#557366" font-size="17">범용 path·URL·shell 금지</text>
+    <rect x="836" y="152" width="300" height="132" rx="20" fill="#fff7e8" stroke="#d0a04c"/><text x="986" y="194" text-anchor="middle" fill="#89631f" font-size="22" font-weight="800">3. 자원 한도</text><text x="864" y="234" fill="#77674c" font-size="17">memory·feed·suspension 설정</text><text x="864" y="264" fill="#77674c" font-size="17">host callback deadline 별도 적용</text>
+    <rect x="64" y="400" width="300" height="132" rx="20" fill="#f2edff" stroke="#8b75c5"/><text x="214" y="442" text-anchor="middle" fill="#624c98" font-size="22" font-weight="800">4. 상태 신뢰</text><text x="92" y="482" fill="#6c6080" font-size="17">snapshot provenance·호환성</text><text x="92" y="512" fill="#6c6080" font-size="17">복원 뒤 capability 재검증</text>
+    <rect x="450" y="400" width="300" height="132" rx="20" fill="#fff0ed" stroke="#d77965"/><text x="600" y="442" text-anchor="middle" fill="#963f31" font-size="22" font-weight="800">5. 공격·장애 주입</text><text x="478" y="482" fill="#795b55" font-size="17">path·symlink·callback 우회</text><text x="478" y="512" fill="#795b55" font-size="17">OOM·timeout·worker crash</text>
+    <rect x="836" y="400" width="300" height="132" rx="20" fill="#eaf8f7" stroke="#48a39d"/><text x="986" y="442" text-anchor="middle" fill="#286f6a" font-size="22" font-weight="800">6. 격리 선택</text><text x="864" y="482" fill="#52716e" font-size="17">동일 신뢰 도메인만 local worker</text><text x="864" y="512" fill="#52716e" font-size="17">고위험·멀티테넌트는 VM 추가</text>
+  </g>
+  <path d="M364 218H436" stroke="#4c7482" stroke-width="4" marker-end="url(#a)"/><path d="M750 218H822" stroke="#4c7482" stroke-width="4" marker-end="url(#a)"/><path d="M986 284V344H214V386" fill="none" stroke="#4c7482" stroke-width="4" marker-end="url(#a)"/><path d="M364 466H436" stroke="#4c7482" stroke-width="4" marker-end="url(#a)"/><path d="M750 466H822" stroke="#4c7482" stroke-width="4" marker-end="url(#a)"/>
+  <rect x="124" y="620" width="952" height="78" rx="18" fill="#243e49"/>
+  <text x="600" y="650" text-anchor="middle" fill="#b9dae1" font-family="Arial, sans-serif" font-size="17" font-weight="700">승격 원칙</text><text x="600" y="681" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="22" font-weight="800">낮은 지연은 보너스다. capability와 실패 경계가 증명될 때만 채택한다.</text>
+  <path d="M986 532V606" stroke="#48a39d" stroke-width="4" marker-end="url(#a)"/>
+</svg>

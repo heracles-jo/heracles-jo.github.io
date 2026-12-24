@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Pydantic Monty Python 샌드박스 검증 기준</title>
+  <desc id="desc">AI가 생성한 Python 코드를 언어 수준 capability, host function, mount, resource limit로 통제하는 구조</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101827"/><stop offset="1" stop-color="#163f4a"/></linearGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#34d399"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-opacity="0.3"/></filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0 0L0 6L9 3Z" fill="#5eead4"/></marker>
+  </defs>
+  <rect width="1200" height="630" rx="28" fill="url(#bg)"/>
+  <circle cx="1080" cy="70" r="200" fill="#34d399" opacity="0.08"/><circle cx="80" cy="610" r="230" fill="#38bdf8" opacity="0.08"/>
+  <text x="72" y="86" fill="#9fd6df" font-family="Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="3">LANGUAGE-LEVEL SANDBOX</text>
+  <text x="72" y="157" fill="#ffffff" font-family="Arial, sans-serif" font-size="50" font-weight="800">Pydantic Monty Python 샌드박스</text>
+  <text x="72" y="215" fill="#d2f4ef" font-family="Arial, sans-serif" font-size="30" font-weight="600">AI 코드 실행의 권한·한계 검증 기준</text>
+  <g filter="url(#shadow)" font-family="Arial, sans-serif">
+    <rect x="72" y="292" width="248" height="132" rx="20" fill="#172b3a" stroke="#3b82a6"/>
+    <text x="196" y="340" text-anchor="middle" fill="#38bdf8" font-size="22" font-weight="800">NO AMBIENT ACCESS</text><text x="196" y="380" text-anchor="middle" fill="#f1fbff" font-size="20">기본 권한 없음</text><text x="196" y="408" text-anchor="middle" fill="#aacbd4" font-size="16">file · env · socket · process</text>
+    <rect x="476" y="292" width="248" height="132" rx="20" fill="#172b3a" stroke="#35a58a"/>
+    <text x="600" y="340" text-anchor="middle" fill="#5eead4" font-size="22" font-weight="800">EXPLICIT CAPABILITY</text><text x="600" y="380" text-anchor="middle" fill="#f1fbff" font-size="20">좁은 권한 주입</text><text x="600" y="408" text-anchor="middle" fill="#aacbd4" font-size="16">function · object · mount</text>
+    <rect x="880" y="292" width="248" height="132" rx="20" fill="#172b3a" stroke="#c79645"/>
+    <text x="1004" y="340" text-anchor="middle" fill="#fbbf24" font-size="22" font-weight="800">VERIFY LIMITS</text><text x="1004" y="380" text-anchor="middle" fill="#f1fbff" font-size="20">자원·의미 검증</text><text x="1004" y="408" text-anchor="middle" fill="#aacbd4" font-size="16">time · memory · compatibility</text>
+  </g>
+  <path d="M330 358H460" stroke="url(#flow)" stroke-width="5" marker-end="url(#arrow)"/><path d="M734 358H864" stroke="url(#flow)" stroke-width="5" marker-end="url(#arrow)"/>
+  <rect x="72" y="496" width="1056" height="68" rx="18" fill="#0d2630" stroke="#315b65"/>
+  <text x="600" y="539" text-anchor="middle" fill="#e7fffb" font-family="Arial, sans-serif" font-size="22" font-weight="700">빠른 실행보다 host callback · mount · snapshot의 신뢰 경계를 먼저 설계한다</text>
+</svg>

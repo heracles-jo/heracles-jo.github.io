@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Monty 언어 수준 샌드박스의 capability 아키텍처</title>
+  <desc id="desc">모델 생성 Python이 Monty worker 안에서 실행되고 명시적으로 주입된 host function, object, mount만 suspension 경계를 통해 사용하는 구조</desc>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0 0L0 6L9 3Z" fill="#397c86"/></marker><filter id="s"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-opacity="0.13"/></filter></defs>
+  <rect width="1200" height="760" fill="#f5f9fa"/>
+  <text x="60" y="62" fill="#17313a" font-family="Arial, sans-serif" font-size="34" font-weight="800">권한은 차단 목록이 아니라 존재하는 연산의 목록으로 만든다</text>
+  <text x="60" y="100" fill="#58727a" font-family="Arial, sans-serif" font-size="19">sandbox code는 호스트 연산을 직접 실행하지 않고 suspension에서 멈춘 뒤 host가 허용한 결과만 받는다.</text>
+  <g font-family="Arial, sans-serif" filter="url(#s)">
+    <rect x="60" y="154" width="260" height="172" rx="20" fill="#fff" stroke="#668e9a"/>
+    <text x="190" y="198" text-anchor="middle" fill="#275563" font-size="23" font-weight="800">모델 생성 Python</text><text x="88" y="240" fill="#5b7178" font-size="17">• 제한된 Python subset</text><text x="88" y="272" fill="#5b7178" font-size="17">• 파일·환경·socket 없음</text><text x="88" y="304" fill="#5b7178" font-size="17">• host native code 직접 호출 없음</text>
+    <rect x="470" y="136" width="260" height="208" rx="22" fill="#e8f6f4" stroke="#3b9a87"/>
+    <text x="600" y="184" text-anchor="middle" fill="#216b5d" font-size="24" font-weight="800">Monty Worker</text><text x="498" y="226" fill="#4d7069" font-size="17">• interpreter bytecode VM</text><text x="498" y="258" fill="#4d7069" font-size="17">• subprocess crash isolation</text><text x="498" y="290" fill="#4d7069" font-size="17">• memory·time·suspension limit</text><text x="498" y="322" fill="#4d7069" font-size="17">• worker recycle·protocol budget</text>
+    <rect x="880" y="154" width="260" height="172" rx="20" fill="#fff8e8" stroke="#c59642"/>
+    <text x="1010" y="198" text-anchor="middle" fill="#845e1d" font-size="23" font-weight="800">Host Application</text><text x="908" y="240" fill="#75664a" font-size="17">• 승인·감사·rate limit</text><text x="908" y="272" fill="#75664a" font-size="17">• callback argument 검증</text><text x="908" y="304" fill="#75664a" font-size="17">• session 수명·총비용 통제</text>
+  </g>
+  <path d="M320 240H454" stroke="#397c86" stroke-width="4" marker-end="url(#a)"/><path d="M730 240H864" stroke="#397c86" stroke-width="4" marker-end="url(#a)"/>
+  <text x="388" y="222" text-anchor="middle" fill="#52747d" font-family="Arial, sans-serif" font-size="15">compile · execute</text><text x="797" y="222" text-anchor="middle" fill="#52747d" font-family="Arial, sans-serif" font-size="15">suspend · validate · resume</text>
+  <g font-family="Arial, sans-serif" filter="url(#s)">
+    <rect x="74" y="442" width="310" height="176" rx="20" fill="#edf6ff" stroke="#5a89bd"/><text x="229" y="486" text-anchor="middle" fill="#315f91" font-size="22" font-weight="800">Host Functions · Objects</text><text x="104" y="528" fill="#536d88" font-size="17">좁은 업무 함수만 노출</text><text x="104" y="560" fill="#536d88" font-size="17">method·attribute allowlist</text><text x="104" y="592" fill="#536d88" font-size="17">URL·path·SQL·shell 인자 검증</text>
+    <rect x="445" y="442" width="310" height="176" rx="20" fill="#eefaf2" stroke="#55a378"/><text x="600" y="486" text-anchor="middle" fill="#2d7250" font-size="22" font-weight="800">Mount · Virtual FS</text><text x="475" y="528" fill="#557263" font-size="17">read-only · overlay 우선</text><text x="475" y="560" fill="#557263" font-size="17">directory descriptor 경계</text><text x="475" y="592" fill="#557263" font-size="17">host path와 symlink 노출 제한</text>
+    <rect x="816" y="442" width="310" height="176" rx="20" fill="#f6efff" stroke="#8b70bd"/><text x="971" y="486" text-anchor="middle" fill="#624790" font-size="22" font-weight="800">Snapshot · Approval</text><text x="846" y="528" fill="#6a5b7d" font-size="17">민감 호출에서 일시정지</text><text x="846" y="560" fill="#6a5b7d" font-size="17">MAC·서명으로 provenance 확인</text><text x="846" y="592" fill="#6a5b7d" font-size="17">복원 시 capability 재주입</text>
+  </g>
+  <path d="M520 344L310 428" stroke="#397c86" stroke-width="4" marker-end="url(#a)"/><path d="M600 344V428" stroke="#397c86" stroke-width="4" marker-end="url(#a)"/><path d="M680 344L890 428" stroke="#397c86" stroke-width="4" marker-end="url(#a)"/>
+  <rect x="130" y="674" width="940" height="48" rx="13" fill="#dcecef"/><text x="600" y="705" text-anchor="middle" fill="#294c55" font-family="Arial, sans-serif" font-size="18" font-weight="700">보안 강도는 interpreter만이 아니라 주입한 capability의 폭과 host 측 검증 품질로 결정된다.</text>
+</svg>
