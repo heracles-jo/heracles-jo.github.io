@@ -1310,3 +1310,14 @@
     - "Python sandbox"
   slug: "pydantic-monty-python-sandbox"
   summary: "Monty의 언어 수준 capability, host function, mount, 자원 제한과 snapshot 구조를 분석하고 container·MicroVM과의 선택 기준 및 PoC 게이트를 정리."
+- date: 2026-12-26
+  title: "Echo Dot 로컬 음성 위성: Home Assistant 전환의 보안 경계"
+  github_repo: "https://github.com/Gamer92000/echo-dot-assist"
+  main_keyword: "Echo Dot 로컬 음성 위성"
+  related_keywords:
+    - "echo-dot-assist"
+    - "Home Assistant Assist"
+    - "로컬 음성 인터페이스"
+    - "IoT 네트워크 격리"
+  slug: "echo-dot-local-home-assistant-voice-satellite"
+  summary: "echo-dot-assist의 구형 Echo 오디오 전처리 재사용, exploit 기반 설치, ESPHome·Wyoming 연결, 네트워크 격리, 음성 권한과 업데이트·복구 검증 기준을 정리."

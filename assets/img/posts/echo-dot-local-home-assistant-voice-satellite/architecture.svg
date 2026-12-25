@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Echo Dot 로컬 음성 위성 아키텍처</title>
+  <desc id="desc">마이크 전처리와 wake word부터 hassmic, ESPHome 또는 Wyoming, Home Assistant의 STT와 대화 에이전트, TTS로 이어지는 경로</desc>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L10,3 L0,6 Z" fill="#49718b"/></marker></defs>
+  <rect width="1200" height="760" fill="#f6f9fc"/>
+  <text x="60" y="65" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#142b3b">로컬 음성 경로와 실제 신뢰 경계</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="55" y="120" width="300" height="510" rx="24" fill="#152536"/>
+    <text x="88" y="165" font-size="25" font-weight="700" fill="#fff">루팅된 Echo</text>
+    <rect x="90" y="205" width="230" height="82" rx="16" fill="#24465e" stroke="#65d9ff" stroke-width="3"/><text x="118" y="240" font-size="20" fill="#fff">마이크 배열 · AEC</text><text x="126" y="268" font-size="17" fill="#bed9e8">Amazon audio front-end</text>
+    <rect x="90" y="325" width="230" height="82" rx="16" fill="#24465e" stroke="#65d9ff" stroke-width="3"/><text x="132" y="360" font-size="20" fill="#fff">Wake word engine</text><text x="124" y="388" font-size="17" fill="#bed9e8">stock 또는 local model</text>
+    <rect x="90" y="445" width="230" height="120" rx="16" fill="#19514a" stroke="#61efbd" stroke-width="3"/><text x="163" y="482" font-size="22" font-weight="700" fill="#fff">hassmic</text><text x="118" y="515" font-size="17" fill="#d8fff2">audio · button · ring</text><text x="107" y="543" font-size="17" fill="#d8fff2">firewall · signed update</text>
+    <text x="94" y="602" font-size="16" fill="#ffcf9d">구형 firmware · local root</text>
+
+    <rect x="425" y="155" width="260" height="180" rx="22" fill="#fff" stroke="#4389ad" stroke-width="4"/>
+    <text x="480" y="198" font-size="24" font-weight="700" fill="#17374a">연결 프로토콜</text>
+    <rect x="463" y="225" width="185" height="42" rx="12" fill="#dff5ff"/><text x="505" y="253" font-size="19" fill="#17374a">ESPHome</text>
+    <rect x="463" y="282" width="185" height="42" rx="12" fill="#fff0d7"/><text x="508" y="310" font-size="19" fill="#6b4510">Wyoming</text>
+    <text x="446" y="365" font-size="16" fill="#59717f">암호화 pairing / 무인증 경계</text>
+
+    <rect x="755" y="105" width="385" height="540" rx="24" fill="#fff" stroke="#2d6b55" stroke-width="4"/>
+    <text x="800" y="153" font-size="27" font-weight="700" fill="#174331">Home Assistant</text>
+    <rect x="800" y="195" width="295" height="72" rx="14" fill="#e1f8ee"/><text x="915" y="238" font-size="21" fill="#174331">STT</text>
+    <rect x="800" y="300" width="295" height="92" rx="14" fill="#e1f8ee"/><text x="858" y="338" font-size="21" fill="#174331">Conversation agent</text><text x="850" y="370" font-size="16" fill="#4c6a5e">local 또는 cloud LLM</text>
+    <rect x="800" y="425" width="295" height="72" rx="14" fill="#e1f8ee"/><text x="918" y="468" font-size="21" fill="#174331">TTS</text>
+    <rect x="800" y="530" width="295" height="72" rx="14" fill="#ffe7e7"/><text x="845" y="570" font-size="19" fill="#7a2828">물리 장치 · 자동화</text>
+
+    <path d="M320 505H425" stroke="#49718b" stroke-width="5" marker-end="url(#a)"/>
+    <path d="M685 245H755" stroke="#49718b" stroke-width="5" marker-end="url(#a)"/>
+    <path d="M947 267V300" stroke="#49718b" stroke-width="4" marker-end="url(#a)"/>
+    <path d="M947 392V425" stroke="#49718b" stroke-width="4" marker-end="url(#a)"/>
+    <path d="M947 497V530" stroke="#49718b" stroke-width="4" marker-end="url(#a)"/>
+
+    <rect x="405" y="665" width="430" height="58" rx="18" fill="#fff2d8" stroke="#d79c2f" stroke-width="2"/>
+    <text x="443" y="700" font-size="19" font-weight="700" fill="#67490e">“Amazon 차단”과 “음성 전체 로컬 처리”는 같은 말이 아니다</text>
+  </g>
+</svg>

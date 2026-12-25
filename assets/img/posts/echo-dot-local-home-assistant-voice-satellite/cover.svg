@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Echo Dot 로컬 음성 위성 보안 경계</title>
+  <desc id="desc">Echo 장치에서 Home Assistant로 이어지는 로컬 음성 경로와 네트워크 보안 경계</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#09111f"/><stop offset="1" stop-color="#16324a"/></linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#42d3ff"/><stop offset="1" stop-color="#53f3b1"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g opacity=".16" stroke="#7ddcff"><path d="M0 110h1200M0 210h1200M0 310h1200M0 410h1200M0 510h1200"/><path d="M120 0v630M320 0v630M520 0v630M720 0v630M920 0v630M1120 0v630"/></g>
+  <g transform="translate(770 120)">
+    <ellipse cx="170" cy="330" rx="190" ry="42" fill="#05090f" opacity=".55"/>
+    <rect x="35" y="70" width="270" height="280" rx="128" fill="#1f2937" stroke="#587087" stroke-width="4"/>
+    <ellipse cx="170" cy="82" rx="134" ry="47" fill="#111827" stroke="url(#ring)" stroke-width="12" filter="url(#glow)"/>
+    <circle cx="170" cy="82" r="15" fill="#53f3b1"/><circle cx="118" cy="82" r="8" fill="#8aa3b9"/><circle cx="222" cy="82" r="8" fill="#8aa3b9"/>
+    <path d="M90 215q80-70 160 0M115 250q55-45 110 0M145 282q25-20 50 0" fill="none" stroke="#42d3ff" stroke-width="10" stroke-linecap="round" opacity=".9"/>
+  </g>
+  <g font-family="Arial, sans-serif" fill="#f8fbff">
+    <text x="80" y="115" font-size="28" fill="#53f3b1" font-weight="700">LOCAL VOICE SATELLITE</text>
+    <text x="80" y="190" font-size="55" font-weight="800">Echo Dot 로컬 음성 위성</text>
+    <text x="80" y="260" font-size="42" font-weight="700">Home Assistant 전환의 보안 경계</text>
+    <text x="82" y="350" font-size="25" fill="#b9cee0">부트로더 · 펌웨어 · 네트워크 격리</text>
+    <text x="82" y="392" font-size="25" fill="#b9cee0">음성 권한 · 서명 업데이트 · 복구</text>
+  </g>
+  <g transform="translate(82 475)" font-family="Arial, sans-serif" font-size="20" font-weight="700">
+    <rect width="195" height="54" rx="27" fill="#173f57" stroke="#42d3ff"/><text x="27" y="34" fill="#dff8ff">echo-dot-assist</text>
+    <rect x="215" width="210" height="54" rx="27" fill="#16483c" stroke="#53f3b1"/><text x="246" y="34" fill="#e0fff4">Home Assistant</text>
+  </g>
+</svg>

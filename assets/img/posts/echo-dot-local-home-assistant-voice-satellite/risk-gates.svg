@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Echo Dot 로컬 음성 위성 위험 게이트</title>
+  <desc id="desc">장치 식별, 설치 복구, 네트워크 격리, 음성 권한, 업데이트와 운영 종료를 순서대로 검증하는 의사결정 흐름</desc>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L10,3 L0,6 Z" fill="#557184"/></marker></defs>
+  <rect width="1200" height="760" fill="#fbfcfe"/>
+  <text x="62" y="65" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#172d3b">Production 음성 단말 승격 게이트</text>
+  <g font-family="Arial,sans-serif">
+    <g transform="translate(60 125)"><rect width="300" height="145" rx="22" fill="#e7f5ff" stroke="#3184b5" stroke-width="3"/><text x="28" y="42" font-size="22" font-weight="700" fill="#194a68">1. 장치·펌웨어 일치</text><text x="28" y="78" font-size="17" fill="#365b70">model · codename · hash</text><text x="28" y="108" font-size="17" fill="#365b70">지원 variant가 아니면 중단</text></g>
+    <g transform="translate(450 125)"><rect width="300" height="145" rx="22" fill="#fff2dc" stroke="#d89127" stroke-width="3"/><text x="28" y="42" font-size="22" font-weight="700" fill="#754b12">2. 설치·복구 가능</text><text x="28" y="78" font-size="17" fill="#72572f">unlock · TWRP · stock image</text><text x="28" y="108" font-size="17" fill="#72572f">brick 복구 불가면 실험 중단</text></g>
+    <g transform="translate(840 125)"><rect width="300" height="145" rx="22" fill="#e8f8ef" stroke="#3a9b68" stroke-width="3"/><text x="28" y="42" font-size="22" font-weight="700" fill="#205f41">3. 네트워크 격리</text><text x="28" y="78" font-size="17" fill="#3f6754">internet deny · allowlist</text><text x="28" y="108" font-size="17" fill="#3f6754">예상 밖 egress 0건</text></g>
+    <path d="M360 198H450" stroke="#557184" stroke-width="5" marker-end="url(#a)"/><path d="M750 198H840" stroke="#557184" stroke-width="5" marker-end="url(#a)"/>
+
+    <g transform="translate(840 365)"><rect width="300" height="145" rx="22" fill="#f0ecff" stroke="#795dc6" stroke-width="3"/><text x="28" y="42" font-size="22" font-weight="700" fill="#49378c">4. 음성 권한 분리</text><text x="28" y="78" font-size="17" fill="#5f5385">저위험 intent만 자동 실행</text><text x="28" y="108" font-size="17" fill="#5f5385">출입·보안은 추가 승인</text></g>
+    <g transform="translate(450 365)"><rect width="300" height="145" rx="22" fill="#e9f4f5" stroke="#338b91" stroke-width="3"/><text x="28" y="42" font-size="22" font-weight="700" fill="#215a5e">5. Canary 업데이트</text><text x="28" y="78" font-size="17" fill="#40676a">서명 · boot · audio · firewall</text><text x="28" y="108" font-size="17" fill="#40676a">대표 장치 검증 후 확대</text></g>
+    <g transform="translate(60 365)"><rect width="300" height="145" rx="22" fill="#ffeaea" stroke="#c14d4d" stroke-width="3"/><text x="28" y="42" font-size="22" font-weight="700" fill="#772d2d">6. 장애·폐기 복구</text><text x="28" y="78" font-size="17" fill="#775050">HA 중단 · key 폐기 · reset</text><text x="28" y="108" font-size="17" fill="#775050">현장 수동 경로 확보</text></g>
+    <path d="M990 270V365" stroke="#557184" stroke-width="5" marker-end="url(#a)"/><path d="M840 438H750" stroke="#557184" stroke-width="5" marker-end="url(#a)"/><path d="M450 438H360" stroke="#557184" stroke-width="5" marker-end="url(#a)"/>
+
+    <rect x="260" y="610" width="680" height="85" rx="22" fill="#183348"/>
+    <text x="325" y="647" font-size="23" font-weight="700" fill="#fff">모든 게이트 통과 → 비필수 자동화부터 제한 승격</text>
+    <text x="350" y="678" font-size="18" fill="#c7e0ef">하나라도 실패 → lab VLAN의 실험용 speaker로 유지</text>
+  </g>
+</svg>
