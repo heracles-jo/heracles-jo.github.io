@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">CP-SAT 스케줄링 검증 아키텍처</title>
+  <desc id="desc">입력 snapshot, 모델 builder, CP-SAT solver, 독립 validator와 승인된 일정의 흐름</desc>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L10,3 L0,6 Z" fill="#47728a"/></marker></defs>
+  <rect width="1200" height="760" fill="#f5f8fb"/>
+  <text x="55" y="62" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#152f40">Solver 안과 밖을 분리한 최적화 아키텍처</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="50" y="130" width="230" height="430" rx="24" fill="#142a3a"/>
+    <text x="85" y="178" font-size="25" font-weight="700" fill="#fff">업무 입력</text>
+    <rect x="82" y="215" width="166" height="65" rx="14" fill="#244d65"/><text x="112" y="255" font-size="19" fill="#fff">작업·주문</text>
+    <rect x="82" y="305" width="166" height="65" rx="14" fill="#244d65"/><text x="112" y="345" font-size="19" fill="#fff">자원·달력</text>
+    <rect x="82" y="395" width="166" height="65" rx="14" fill="#244d65"/><text x="107" y="435" font-size="19" fill="#fff">비용·우선순위</text>
+    <text x="88" y="510" font-size="16" fill="#a8cbdc">snapshot · schema · unit</text>
+
+    <rect x="340" y="110" width="260" height="490" rx="24" fill="#fff" stroke="#4b89aa" stroke-width="4"/>
+    <text x="390" y="160" font-size="25" font-weight="700" fill="#17374a">Model Builder</text>
+    <rect x="380" y="205" width="180" height="62" rx="14" fill="#dff4ff"/><text x="413" y="244" font-size="19" fill="#17374a">integer domain</text>
+    <rect x="380" y="292" width="180" height="62" rx="14" fill="#dff4ff"/><text x="407" y="331" font-size="19" fill="#17374a">interval·presence</text>
+    <rect x="380" y="379" width="180" height="62" rx="14" fill="#dff4ff"/><text x="402" y="418" font-size="19" fill="#17374a">hard / soft 제약</text>
+    <rect x="380" y="466" width="180" height="62" rx="14" fill="#dff4ff"/><text x="405" y="505" font-size="19" fill="#17374a">objective scale</text>
+
+    <rect x="665" y="155" width="210" height="190" rx="22" fill="#183c4b" stroke="#5dd6ff" stroke-width="4"/>
+    <text x="711" y="205" font-size="27" font-weight="700" fill="#fff">CP-SAT</text>
+    <text x="704" y="250" font-size="18" fill="#c7e7f3">presolve · search</text>
+    <text x="701" y="282" font-size="18" fill="#c7e7f3">propagation · cuts</text>
+    <text x="705" y="314" font-size="18" fill="#c7e7f3">status · objective</text>
+
+    <rect x="665" y="400" width="210" height="190" rx="22" fill="#fff" stroke="#2c9a70" stroke-width="4"/>
+    <text x="696" y="450" font-size="25" font-weight="700" fill="#15553c">독립 Validator</text>
+    <text x="698" y="494" font-size="18" fill="#325f50">overlap · capacity</text>
+    <text x="698" y="526" font-size="18" fill="#325f50">precedence · calendar</text>
+    <text x="698" y="558" font-size="18" fill="#325f50">objective 재계산</text>
+
+    <rect x="945" y="180" width="205" height="380" rx="24" fill="#fff" stroke="#d49a32" stroke-width="4"/>
+    <text x="980" y="228" font-size="24" font-weight="700" fill="#644712">승격 판단</text>
+    <rect x="980" y="270" width="135" height="58" rx="14" fill="#fff1d8"/><text x="1008" y="306" font-size="18" fill="#644712">KPI diff</text>
+    <rect x="980" y="350" width="135" height="58" rx="14" fill="#fff1d8"/><text x="1004" y="386" font-size="18" fill="#644712">사람 승인</text>
+    <rect x="980" y="430" width="135" height="58" rx="14" fill="#e2f8ee"/><text x="999" y="466" font-size="18" fill="#17563f">일정 dispatch</text>
+
+    <path d="M280 350H340" stroke="#47728a" stroke-width="5" marker-end="url(#a)"/>
+    <path d="M600 250H665" stroke="#47728a" stroke-width="5" marker-end="url(#a)"/>
+    <path d="M770 345V400" stroke="#47728a" stroke-width="5" marker-end="url(#a)"/>
+    <path d="M875 495H945" stroke="#47728a" stroke-width="5" marker-end="url(#a)"/>
+    <path d="M945 300H885V250H875" fill="none" stroke="#b47b28" stroke-width="3" stroke-dasharray="10 8" marker-end="url(#a)"/>
+
+    <rect x="240" y="645" width="720" height="65" rx="18" fill="#eaf1f5" stroke="#8ba8b8" stroke-width="2"/>
+    <text x="294" y="685" font-size="20" font-weight="700" fill="#29485a">OPTIMAL은 모델 내부의 상태다 — 업무 유효성은 외부 증거로 확인한다</text>
+  </g>
+</svg>

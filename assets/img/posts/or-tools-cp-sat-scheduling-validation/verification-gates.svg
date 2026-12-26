@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">CP-SAT 버전 승격 검증 게이트</title>
+  <desc id="desc">스키마부터 소형 정답, 독립 검산, 버전 비교, shadow, production까지 이어지는 단계별 게이트</desc>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L10,3 L0,6 Z" fill="#557687"/></marker></defs>
+  <rect width="1200" height="760" fill="#f7f9fb"/>
+  <text x="60" y="64" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#173243">새 solver 버전을 production에 올리는 여섯 개 게이트</text>
+  <g font-family="Arial,sans-serif">
+    <path d="M120 375H1080" stroke="#9cb1bd" stroke-width="8" marker-end="url(#a)"/>
+    <g transform="translate(65 150)">
+      <rect width="170" height="220" rx="22" fill="#17384b"/>
+      <circle cx="85" cy="62" r="28" fill="#59d2ff"/><text x="77" y="71" font-size="27" font-weight="700" fill="#123">1</text>
+      <text x="41" y="118" font-size="22" font-weight="700" fill="#fff">Schema</text>
+      <text x="24" y="154" font-size="16" fill="#cbe6f2">unit · timezone</text><text x="24" y="181" font-size="16" fill="#cbe6f2">domain · calendar</text>
+    </g>
+    <g transform="translate(245 390)">
+      <rect width="170" height="220" rx="22" fill="#fff" stroke="#3986aa" stroke-width="4"/>
+      <circle cx="85" cy="62" r="28" fill="#59d2ff"/><text x="77" y="71" font-size="27" font-weight="700" fill="#123">2</text>
+      <text x="32" y="118" font-size="22" font-weight="700" fill="#17384b">Small Oracle</text>
+      <text x="23" y="154" font-size="16" fill="#456576">완전 탐색 정답</text><text x="23" y="181" font-size="16" fill="#456576">status · optimum</text>
+    </g>
+    <g transform="translate(425 150)">
+      <rect width="170" height="220" rx="22" fill="#174f43"/>
+      <circle cx="85" cy="62" r="28" fill="#75efb6"/><text x="77" y="71" font-size="27" font-weight="700" fill="#143">3</text>
+      <text x="38" y="118" font-size="22" font-weight="700" fill="#fff">Validator</text>
+      <text x="22" y="154" font-size="16" fill="#d8fff0">hard constraint</text><text x="22" y="181" font-size="16" fill="#d8fff0">objective recalc</text>
+    </g>
+    <g transform="translate(605 390)">
+      <rect width="170" height="220" rx="22" fill="#fff" stroke="#2f9a72" stroke-width="4"/>
+      <circle cx="85" cy="62" r="28" fill="#75efb6"/><text x="77" y="71" font-size="27" font-weight="700" fill="#143">4</text>
+      <text x="31" y="118" font-size="22" font-weight="700" fill="#174f43">Differential</text>
+      <text x="22" y="154" font-size="16" fill="#3b6858">old / new version</text><text x="22" y="181" font-size="16" fill="#3b6858">parameter matrix</text>
+    </g>
+    <g transform="translate(785 150)">
+      <rect width="170" height="220" rx="22" fill="#684b1d"/>
+      <circle cx="85" cy="62" r="28" fill="#ffd16f"/><text x="77" y="71" font-size="27" font-weight="700" fill="#543">5</text>
+      <text x="47" y="118" font-size="22" font-weight="700" fill="#fff">Shadow</text>
+      <text x="23" y="154" font-size="16" fill="#fff0cd">실제 입력 재생</text><text x="23" y="181" font-size="16" fill="#fff0cd">권한 없는 비교</text>
+    </g>
+    <g transform="translate(965 390)">
+      <rect width="170" height="220" rx="22" fill="#fff" stroke="#d39a35" stroke-width="4"/>
+      <circle cx="85" cy="62" r="28" fill="#ffd16f"/><text x="77" y="71" font-size="27" font-weight="700" fill="#543">6</text>
+      <text x="25" y="118" font-size="22" font-weight="700" fill="#684b1d">Canary + Rollback</text>
+      <text x="22" y="154" font-size="16" fill="#765d31">제한된 dispatch</text><text x="22" y="181" font-size="16" fill="#765d31">artifact 복구</text>
+    </g>
+    <rect x="250" y="675" width="700" height="55" rx="17" fill="#ffe8e8" stroke="#c75b5b" stroke-width="2"/>
+    <text x="310" y="709" font-size="19" font-weight="700" fill="#792d2d">어느 단계든 hard constraint 위반 또는 정답 불일치가 있으면 승격 중단</text>
+  </g>
+</svg>

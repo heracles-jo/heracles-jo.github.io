@@ -1321,3 +1321,14 @@
     - "IoT 네트워크 격리"
   slug: "echo-dot-local-home-assistant-voice-satellite"
   summary: "echo-dot-assist의 구형 Echo 오디오 전처리 재사용, exploit 기반 설치, ESPHome·Wyoming 연결, 네트워크 격리, 음성 권한과 업데이트·복구 검증 기준을 정리."
+- date: 2026-12-27
+  title: "OR-Tools CP-SAT 스케줄링: 최적해를 믿기 위한 회귀 검증"
+  github_repo: "https://github.com/google/or-tools"
+  main_keyword: "OR-Tools CP-SAT 스케줄링"
+  related_keywords:
+    - "제약 프로그래밍"
+    - "스케줄링 최적화"
+    - "solver 회귀 테스트"
+    - "독립 결과 검산"
+  slug: "or-tools-cp-sat-scheduling-validation"
+  summary: "OR-Tools CP-SAT의 interval·precedence·capacity 모델을 운영할 때 status 구분, 독립 검산, 소형 oracle, 버전·파라미터 differential과 shadow 승격 기준을 정리."

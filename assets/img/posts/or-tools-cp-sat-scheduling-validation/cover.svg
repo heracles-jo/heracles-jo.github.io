@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">OR-Tools CP-SAT 스케줄링 회귀 검증</title>
+  <desc id="desc">작업 일정과 제약 그래프를 독립 검산 게이트로 확인하는 최적화 시스템</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081426"/><stop offset="1" stop-color="#163c49"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#58d4ff"/><stop offset="1" stop-color="#72f0ad"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g opacity=".12" stroke="#79cce4"><path d="M0 105h1200M0 205h1200M0 305h1200M0 405h1200M0 505h1200"/><path d="M100 0v630M300 0v630M500 0v630M700 0v630M900 0v630M1100 0v630"/></g>
+  <g transform="translate(760 100)">
+    <rect x="0" y="0" width="350" height="410" rx="28" fill="#0d2134" stroke="#49758b" stroke-width="3"/>
+    <text x="34" y="48" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#b8dbea">SCHEDULE / VERIFY</text>
+    <g font-family="Arial,sans-serif" font-size="16" fill="#d9f4ff">
+      <text x="35" y="98">Machine A</text><rect x="130" y="76" width="78" height="34" rx="8" fill="#3285a8"/><rect x="218" y="76" width="98" height="34" rx="8" fill="#286a8a"/>
+      <text x="35" y="156">Machine B</text><rect x="130" y="134" width="118" height="34" rx="8" fill="#317b67"/><rect x="258" y="134" width="58" height="34" rx="8" fill="#43a57f"/>
+      <text x="35" y="214">Machine C</text><rect x="130" y="192" width="54" height="34" rx="8" fill="#86623c"/><rect x="194" y="192" width="122" height="34" rx="8" fill="#a37643"/>
+    </g>
+    <path d="M65 285h215" stroke="url(#accent)" stroke-width="8" stroke-linecap="round" filter="url(#glow)"/>
+    <circle cx="70" cy="285" r="18" fill="#58d4ff"/><circle cx="173" cy="285" r="18" fill="#58d4ff"/><circle cx="278" cy="285" r="18" fill="#72f0ad"/>
+    <path d="M73 347l28 28 62-72" fill="none" stroke="#72f0ad" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="188" y="365" font-family="Arial,sans-serif" font-size="25" font-weight="800" fill="#e8fff4">VALIDATED</text>
+  </g>
+  <g font-family="Arial,sans-serif" fill="#f7fbff">
+    <text x="78" y="112" font-size="27" font-weight="700" fill="#72f0ad">CONSTRAINT OPTIMIZATION</text>
+    <text x="78" y="190" font-size="57" font-weight="800">OR-Tools CP-SAT</text>
+    <text x="78" y="260" font-size="45" font-weight="750">스케줄링 회귀 검증</text>
+    <text x="80" y="345" font-size="24" fill="#b8d2e3">모델 의미 · solver 상태 · 독립 검산</text>
+    <text x="80" y="386" font-size="24" fill="#b8d2e3">버전 differential · shadow 배포</text>
+  </g>
+  <g transform="translate(80 472)" font-family="Arial,sans-serif" font-size="20" font-weight="700">
+    <rect width="154" height="54" rx="27" fill="#143e57" stroke="#58d4ff"/><text x="31" y="34" fill="#e0f8ff">CP-SAT</text>
+    <rect x="174" width="205" height="54" rx="27" fill="#174a3b" stroke="#72f0ad"/><text x="204" y="34" fill="#e6fff2">Scheduling</text>
+  </g>
+</svg>
