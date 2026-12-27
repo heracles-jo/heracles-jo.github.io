@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">AI 2D 게임 아트 파이프라인</title>
+  <desc id="desc">생성 모델의 스프라이트가 검증 게이트를 거쳐 게임 엔진 자산으로 변환되는 흐름</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111827"/><stop offset="1" stop-color="#312e81"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-opacity=".35"/></filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g opacity=".12" stroke="#c4b5fd"><path d="M0 90h1200M0 180h1200M0 270h1200M0 360h1200M0 450h1200M0 540h1200"/><path d="M100 0v630M200 0v630M300 0v630M400 0v630M500 0v630M600 0v630M700 0v630M800 0v630M900 0v630M1000 0v630M1100 0v630"/></g>
+  <text x="72" y="110" fill="#67e8f9" font-family="Arial, sans-serif" font-size="25" font-weight="700">AGENT SPRITE FORGE</text>
+  <text x="72" y="180" fill="#fff" font-family="Arial, sans-serif" font-size="54" font-weight="800">AI 2D 게임 아트</text>
+  <text x="72" y="242" fill="#fff" font-family="Arial, sans-serif" font-size="54" font-weight="800">파이프라인 검증</text>
+  <text x="74" y="292" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="23">모델 출력에서 엔진 자산까지, 생성보다 계약과 증거</text>
+  <g transform="translate(85 370)" filter="url(#shadow)">
+    <rect width="180" height="112" rx="18" fill="#1e293b" stroke="#22d3ee" stroke-width="2"/><text x="90" y="50" text-anchor="middle" fill="#fff" font-family="Arial" font-size="21" font-weight="700">Master Still</text><text x="90" y="80" text-anchor="middle" fill="#94a3b8" font-family="Arial" font-size="16">정체성 기준</text>
+    <path d="M190 56h58" stroke="url(#accent)" stroke-width="6"/><path d="M244 46l18 10-18 10" fill="#a78bfa"/>
+    <rect x="270" width="180" height="112" rx="18" fill="#1e293b" stroke="#a78bfa" stroke-width="2"/><text x="360" y="50" text-anchor="middle" fill="#fff" font-family="Arial" font-size="21" font-weight="700">Frames</text><text x="360" y="80" text-anchor="middle" fill="#94a3b8" font-family="Arial" font-size="16">동작·방향 생성</text>
+    <path d="M460 56h58" stroke="url(#accent)" stroke-width="6"/><path d="M514 46l18 10-18 10" fill="#a78bfa"/>
+    <rect x="540" width="180" height="112" rx="18" fill="#1e293b" stroke="#22d3ee" stroke-width="2"/><text x="630" y="50" text-anchor="middle" fill="#fff" font-family="Arial" font-size="21" font-weight="700">QA Gates</text><text x="630" y="80" text-anchor="middle" fill="#94a3b8" font-family="Arial" font-size="16">크기·색·타이밍</text>
+    <path d="M730 56h58" stroke="url(#accent)" stroke-width="6"/><path d="M784 46l18 10-18 10" fill="#a78bfa"/>
+    <rect x="810" width="180" height="112" rx="18" fill="#1e293b" stroke="#a78bfa" stroke-width="2"/><text x="900" y="50" text-anchor="middle" fill="#fff" font-family="Arial" font-size="21" font-weight="700">Game Engine</text><text x="900" y="80" text-anchor="middle" fill="#94a3b8" font-family="Arial" font-size="16">런타임 왕복 검증</text>
+  </g>
+  <rect x="72" y="555" width="1056" height="5" rx="3" fill="url(#accent)"/>
+</svg>

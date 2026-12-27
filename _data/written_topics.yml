@@ -1332,3 +1332,14 @@
     - "독립 결과 검산"
   slug: "or-tools-cp-sat-scheduling-validation"
   summary: "OR-Tools CP-SAT의 interval·precedence·capacity 모델을 운영할 때 status 구분, 독립 검산, 소형 oracle, 버전·파라미터 differential과 shadow 승격 기준을 정리."
+- date: 2026-12-28
+  title: "AI 2D 게임 아트 파이프라인: Agent Sprite Forge 검증 기준"
+  github_repo: "https://github.com/0x0funky/agent-sprite-forge"
+  main_keyword: "AI 2D 게임 아트 파이프라인"
+  related_keywords:
+    - "Agent Sprite Forge"
+    - "스프라이트 애니메이션"
+    - "게임 자산 검증"
+    - "AI 게임 아트"
+  slug: "agent-sprite-forge-game-art-pipeline"
+  summary: "Agent Sprite Forge의 master still, 동작 생성, 결정론적 QA, 엔진 export를 분해하고 정체성·라이선스·보안·총비용의 도입 기준을 정리."
